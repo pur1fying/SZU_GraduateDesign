@@ -1,0 +1,41 @@
+基础信息
+模拟器版本 :  5.23.0.3181
+
+运行环境
+VT :  开启
+Hyper-V :  开启
+网络环境检测 :  正常
+以管理员运行方式 :  是
+DirectX 11 是否安装 :  是
+防火墙 :  开启（建议关闭）
+
+电脑配置
+主板型号 :  Manufacturer: Micro-Star International Co., Ltd.  Product: X670E GAMING PLUS WIFI (MS-7E16)
+CPU :  AMD Ryzen 9 9950X 16-Core Processor
+系统版本 :  Windows 11 64-bit Kernel 10.0.26200
+显卡驱动 :  正常
+显卡驱动型号 :  595.71 (20260227)
+所有显卡 :  NVIDIA GeForce RTX 5090
+AMD Radeon(TM) Graphics
+Microsoft Basic Render Driver
+当前使用显卡 :  NVIDIA GeForce RTX 5090
+安装磁盘（可用/总）空间 :  307.8 GB/1000 GB
+可用内存/总内存 :  31.9 GB/61.6 GB
+
+安卓设备设置
+Root :  关闭
+显卡渲染模式 :  Vulkan 模式（独家）
+性能设置 :  4 核/6 GB
+手机型号 :  HONOR Magic6
+分辨率 :  1280 × 720
+高帧率 :  开启
+后台保活 :  关闭
+GPU 型号 :  Adreno (TM) 640
+
+网络信息
+
+其它信息
+其它版本信息 :  vm: 120.2.154.005 hyperv: 6.3.50.0 renderer: 0.0.274.0
+Vendor :  NetEase
+OpenGL Renderer :  MuMu GL (Vulkan 1.4.329 NVIDIA GeForce RTX 5090 595.71 _A_)
+OpenGL Version :  OpenGL ES 3.2 V132

@@ -1,0 +1,23 @@
+系统: Microsoft Windows 11 64位 25H2
+CPU: AMD Ryzen 9 9950X 16-Core Processor
+主板: 微星 X670EGAMINGPLUSWIFI(MS-7E16)
+内存: 可用内存(25.8GB) 内存(61.6GB)
+屏幕: 1920x1080
+显卡: NVIDIA GeForce RTX 5090(20260227)【当前使用】
+显卡: GameViewer Virtual Display Adapter(20260228)
+显卡: OrayIddDriver Device(20221115)
+显卡: AMD Radeon(TM) Graphics(20250925)
+OpenGL: 4.6.0 NVIDIA 595.71
+VT:已开启
+HyperV:未关闭，游戏可能崩溃、报错或性能下降
+以管理员身份运行: 是
+安装磁盘: E盘(SSD-NTFS) 可用空间(307GB) 总空间(1000GB)
+模拟器路径: E:\ldplayer\leidian\LDPlayer9\
+模拟器版本: 9.1.43.0(64)
+运行参数: CPU(4核) 内存(4096M) 分辨率(1280x720 DPI 240) FPS(60) 运行时长(00:00:03)
+多开参数: 当前序号(0) 多开数量(1) 高速模式(1) FPS限制(60)
+可用空间: 类型(自动扩充) 可用空间(24GB) 总空间(27GB)
+机型: 品牌(OnePlus) 型号(PHB110)
+ADB 调试: 本地连接
+ADB调试端口: emulator-5554
+ROOT 权限: 开启
